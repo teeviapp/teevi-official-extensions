@@ -1,203 +1,5 @@
 [
   {
-    "id": "20.it-2026-11-28T00:05",
-    "title": "Chicago Med (St. 3 - Ep. 10)",
-    "startDate": "2026-11-28T00:05:00Z",
-    "endDate": "2026-11-28T00:45:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T00:45",
-    "title": "Chicago Med (St. 3 - Ep. 11)",
-    "startDate": "2026-11-28T00:45:00Z",
-    "endDate": "2026-11-28T01:24:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T01:24",
-    "title": "The Flash (St. 7 - Ep. 1)",
-    "startDate": "2026-11-28T01:24:00Z",
-    "endDate": "2026-11-28T02:04:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T02:04",
-    "title": "The Flash (St. 7 - Ep. 2)",
-    "startDate": "2026-11-28T02:04:00Z",
-    "endDate": "2026-11-28T02:45:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T02:45",
-    "title": "Show reel",
-    "description": "Show reel '26",
-    "startDate": "2026-11-28T02:45:00Z",
-    "endDate": "2026-11-28T02:59:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T02:59",
-    "title": "Forever (St. 1 - Ep. 5)",
-    "startDate": "2026-11-28T02:59:00Z",
-    "endDate": "2026-11-28T03:39:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T03:39",
-    "title": "Distretto di Polizia (St. 4 - Ep. 5)",
-    "startDate": "2026-11-28T03:39:00Z",
-    "endDate": "2026-11-28T04:19:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T04:19",
-    "title": "Distretto di Polizia (St. 4 - Ep. 6)",
-    "startDate": "2026-11-28T04:19:00Z",
-    "endDate": "2026-11-28T05:00:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T05:00",
-    "title": "Show reel",
-    "description": "Show reel '26",
-    "startDate": "2026-11-28T05:00:00Z",
-    "endDate": "2026-11-28T05:40:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T05:33",
-    "title": "Distretto di Polizia (St. 4 - Ep. 7)",
-    "startDate": "2026-11-28T05:33:00Z",
-    "endDate": "2026-11-28T06:13:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T06:13",
-    "title": "Distretto di Polizia (St. 4 - Ep. 8)",
-    "startDate": "2026-11-28T06:13:00Z",
-    "endDate": "2026-11-28T06:53:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T06:53",
-    "title": "Forever (St. 1 - Ep. 6)",
-    "startDate": "2026-11-28T06:53:00Z",
-    "endDate": "2026-11-28T07:38:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T07:38",
-    "title": "Forever (St. 1 - Ep. 7)",
-    "startDate": "2026-11-28T07:38:00Z",
-    "endDate": "2026-11-28T08:26:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T08:26",
-    "title": "Forever (St. 1 - Ep. 8)",
-    "startDate": "2026-11-28T08:26:00Z",
-    "endDate": "2026-11-28T09:16:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T09:16",
-    "title": "Legacies (St. 4 - Ep. 13)",
-    "startDate": "2026-11-28T09:16:00Z",
-    "endDate": "2026-11-28T10:08:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T10:08",
-    "title": "Legacies (St. 4 - Ep. 14)",
-    "startDate": "2026-11-28T10:08:00Z",
-    "endDate": "2026-11-28T10:55:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T10:55",
-    "title": "Legacies (St. 4 - Ep. 15)",
-    "startDate": "2026-11-28T10:55:00Z",
-    "endDate": "2026-11-28T11:42:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T11:42",
-    "title": "Legacies (St. 4 - Ep. 16)",
-    "startDate": "2026-11-28T11:42:00Z",
-    "endDate": "2026-11-28T12:34:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T12:34",
-    "title": "Superman & Lois (St. 2 - Ep. 1)",
-    "startDate": "2026-11-28T12:34:00Z",
-    "endDate": "2026-11-28T13:21:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T13:21",
-    "title": "Superman & Lois (St. 2 - Ep. 2)",
-    "startDate": "2026-11-28T13:21:00Z",
-    "endDate": "2026-11-28T14:11:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T14:11",
-    "title": "Superman & Lois (St. 2 - Ep. 3)",
-    "startDate": "2026-11-28T14:11:00Z",
-    "endDate": "2026-11-28T14:58:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T14:58",
-    "title": "Superman & Lois (St. 2 - Ep. 4)",
-    "startDate": "2026-11-28T14:58:00Z",
-    "endDate": "2026-11-28T15:50:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T15:50",
-    "title": "Superman & Lois (St. 2 - Ep. 5)",
-    "startDate": "2026-11-28T15:50:00Z",
-    "endDate": "2026-11-28T16:36:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T16:36",
-    "title": "Superman & Lois (St. 2 - Ep. 6)",
-    "startDate": "2026-11-28T16:36:00Z",
-    "endDate": "2026-11-28T17:22:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T17:22",
-    "title": "Superman & Lois (St. 2 - Ep. 7)",
-    "startDate": "2026-11-28T17:22:00Z",
-    "endDate": "2026-11-28T18:14:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T18:14",
-    "title": "Riders - Amici per la morte (2002)",
-    "startDate": "2026-11-28T18:14:00Z",
-    "endDate": "2026-11-28T20:08:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T20:08",
-    "title": "Programmato per uccidere (1990)",
-    "startDate": "2026-11-28T20:08:00Z",
-    "endDate": "2026-11-28T21:57:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-11-28T21:57",
-    "title": "The Bourne Identity (2002)",
-    "startDate": "2026-11-28T21:57:00Z",
-    "endDate": "2026-11-29T00:02:00Z",
-    "channelId": "20.it"
-  },
-  {
     "id": "20.it-2026-11-29T00:02",
     "title": "Riders - Amici per la morte (2002)",
     "startDate": "2026-11-29T00:02:00Z",
@@ -249,219 +51,410 @@
     "channelId": "20.it"
   },
   {
-    "id": "27Twentyseven.it-2026-11-28T00:46",
+    "id": "20.it-2026-11-29T05:25",
+    "title": "Distretto di Polizia (St. 4 - Ep. 9)",
+    "startDate": "2026-11-29T05:25:00Z",
+    "endDate": "2026-11-29T06:05:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T06:05",
+    "title": "Distretto di Polizia (St. 4 - Ep. 10)",
+    "startDate": "2026-11-29T06:05:00Z",
+    "endDate": "2026-11-29T06:45:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T06:45",
+    "title": "Superman & Lois (St. 2 - Ep. 2)",
+    "startDate": "2026-11-29T06:45:00Z",
+    "endDate": "2026-11-29T07:29:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T07:29",
+    "title": "Superman & Lois (St. 2 - Ep. 3)",
+    "startDate": "2026-11-29T07:29:00Z",
+    "endDate": "2026-11-29T08:20:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T08:20",
+    "title": "Superman & Lois (St. 2 - Ep. 4)",
+    "startDate": "2026-11-29T08:20:00Z",
+    "endDate": "2026-11-29T09:13:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T09:13",
+    "title": "Superman & Lois (St. 2 - Ep. 5)",
+    "startDate": "2026-11-29T09:13:00Z",
+    "endDate": "2026-11-29T10:02:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T10:02",
+    "title": "Superman & Lois (St. 2 - Ep. 6)",
+    "startDate": "2026-11-29T10:02:00Z",
+    "endDate": "2026-11-29T10:55:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T10:55",
+    "title": "Superman & Lois (St. 2 - Ep. 7)",
+    "startDate": "2026-11-29T10:55:00Z",
+    "endDate": "2026-11-29T11:44:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T11:44",
+    "title": "Superman & Lois (St. 2 - Ep. 8)",
+    "startDate": "2026-11-29T11:44:00Z",
+    "endDate": "2026-11-29T12:36:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T12:36",
+    "title": "Superman & Lois (St. 2 - Ep. 9)",
+    "startDate": "2026-11-29T12:36:00Z",
+    "endDate": "2026-11-29T13:26:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T13:26",
+    "title": "Superman & Lois (St. 2 - Ep. 10)",
+    "startDate": "2026-11-29T13:26:00Z",
+    "endDate": "2026-11-29T14:17:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T14:17",
+    "title": "Superman & Lois (St. 2 - Ep. 11)",
+    "startDate": "2026-11-29T14:17:00Z",
+    "endDate": "2026-11-29T15:11:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T15:11",
+    "title": "Superman & Lois (St. 2 - Ep. 12)",
+    "startDate": "2026-11-29T15:11:00Z",
+    "endDate": "2026-11-29T15:59:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T15:59",
+    "title": "Superman & Lois (St. 2 - Ep. 13)",
+    "startDate": "2026-11-29T15:59:00Z",
+    "endDate": "2026-11-29T16:51:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T16:51",
+    "title": "Superman & Lois (St. 2 - Ep. 14)",
+    "startDate": "2026-11-29T16:51:00Z",
+    "endDate": "2026-11-29T17:38:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T17:38",
+    "title": "Superman & Lois (St. 2 - Ep. 15)",
+    "startDate": "2026-11-29T17:38:00Z",
+    "endDate": "2026-11-29T18:27:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T18:27",
+    "title": "Giustizia a tutti i costi (1991)",
+    "startDate": "2026-11-29T18:27:00Z",
+    "endDate": "2026-11-29T20:10:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T20:10",
+    "title": "Cash Out 2: High Rollers (2025)",
+    "startDate": "2026-11-29T20:10:00Z",
+    "endDate": "2026-11-29T22:01:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T22:01",
+    "title": "Programmato per uccidere (1990)",
+    "startDate": "2026-11-29T22:01:00Z",
+    "endDate": "2026-11-29T23:41:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-29T23:41",
+    "title": "Giustizia a tutti i costi (1991)",
+    "startDate": "2026-11-29T23:41:00Z",
+    "endDate": "2026-11-30T01:10:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-30T01:10",
+    "title": "Forever (St. 1 - Ep. 9)",
+    "startDate": "2026-11-30T01:10:00Z",
+    "endDate": "2026-11-30T01:51:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-30T01:51",
+    "title": "Forever (St. 1 - Ep. 10)",
+    "startDate": "2026-11-30T01:51:00Z",
+    "endDate": "2026-11-30T02:31:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-30T02:31",
+    "title": "Show reel",
+    "description": "Show reel '26",
+    "startDate": "2026-11-30T02:31:00Z",
+    "endDate": "2026-11-30T03:00:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-30T03:00",
+    "title": "Distretto di Polizia (St. 4 - Ep. 8)",
+    "startDate": "2026-11-30T03:00:00Z",
+    "endDate": "2026-11-30T03:40:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-30T03:40",
+    "title": "Distretto di Polizia (St. 4 - Ep. 9)",
+    "startDate": "2026-11-30T03:40:00Z",
+    "endDate": "2026-11-30T04:20:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-30T04:20",
+    "title": "Distretto di Polizia (St. 4 - Ep. 10)",
+    "startDate": "2026-11-30T04:20:00Z",
+    "endDate": "2026-11-30T05:00:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-11-30T05:00",
+    "title": "Show reel",
+    "description": "Show reel '26",
+    "startDate": "2026-11-30T05:00:00Z",
+    "endDate": "2026-11-30T05:12:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "27Twentyseven.it-2026-11-29T00:51",
     "title": "Super Car",
-    "description": "S6 Ep15 L' illusionista - Un famoso mago, esperto in numeri di illusionismo, usa le sue doti per uccidere. Il suo prossimo obbiettivo e' Devon Miles, socio della Fondazione.",
-    "startDate": "2026-11-28T00:46:48Z",
-    "endDate": "2026-11-28T01:38:48Z",
+    "description": "S6 Ep16 Il riscatto del campione - Un incontro di pugilato da quaranta milioni di dollari e l'omicidio di un giornalista sportivo costituiscono, per Michael , un nuovo caso.",
+    "startDate": "2026-11-29T00:51:22Z",
+    "endDate": "2026-11-29T01:42:22Z",
     "channelId": "27Twentyseven.it"
   },
   {
-    "id": "Canale5.it-2026-11-28T01:18",
-    "title": "Caduta libera '26 - aut.",
-    "description": "Max Giusti conduce la nuova edizione insieme a Isobel Kinnear: studio rinnovato, band dal vivo, nuova prova finale e un montepremi che puo' raggiungere i 500.000 euro.",
-    "startDate": "2026-11-28T01:18:48Z",
-    "endDate": "2026-11-28T02:09:48Z",
+    "id": "Canale5.it-2026-11-29T00:00",
+    "title": "Tg5 Speciale",
+    "description": "Il Bahrein: un piccolo regno strategico nel Golfo Persico, tra tensioni geopolitiche, interessi economici e ambizioni di sviluppo, dove modernita' e tradizioni convivono.",
+    "startDate": "2026-11-29T00:00:28Z",
+    "endDate": "2026-11-29T00:40:28Z",
     "channelId": "Canale5.it"
   },
   {
-    "id": "CieloTV.it-2026-11-28T01:55",
-    "title": "Affari di famiglia",
-    "description": "S18 Ep13 Hotel California - Tra oggetti piu' o meno rari, piu' o meno preziosi, ritornano gli affari della famiglia piu' divertente e intraprendente che sia mai esistita: gli Harrison!",
-    "startDate": "2026-11-28T01:55:00Z",
-    "endDate": "2026-11-28T02:40:00Z",
+    "id": "CieloTV.it-2026-11-29T01:00",
+    "title": "MasterChef Italia",
+    "description": "Nella Mystery Box, l'estetica del piatto sara' decisiva. Per l'Invention Test, il destino degli aspiranti Chef sara' in mano al vincitore della prova precedente.",
+    "startDate": "2026-11-29T01:00:00Z",
+    "endDate": "2026-11-29T02:10:00Z",
     "channelId": "CieloTV.it"
   },
   {
-    "id": "Cine34.it-2026-11-28T00:12",
-    "title": "L' infermiera di notte",
-    "description": "Un dentista, incallito dongiovanni, e' preoccupato perche' il figlio pare non interessato alle donne. Una bella infermiera cambiera' tutto. Con Gloria Guida. Regia di M. Laurenti; ITA 1979",
-    "startDate": "2026-11-28T00:12:50Z",
-    "endDate": "2026-11-28T01:47:50Z",
+    "id": "Cine34.it-2026-11-29T00:46",
+    "title": "Occhio malocchio prezzemolo e finocchio",
+    "description": "Film in due divertenti episodi incentrati entrambi sul tema dell'occulto. I protagonisti sono rispettivamente Lino Banfi e Johnny Dorelli. Regia di S. Martino; ITA 1983",
+    "startDate": "2026-11-29T00:46:25Z",
+    "endDate": "2026-11-29T02:40:25Z",
     "channelId": "Cine34.it"
   },
   {
-    "id": "Focus.it-2026-11-28T00:52",
-    "title": "E-Planet",
-    "description": "Appuntamento con il Magazine Green all'insegna della sostenibilita'.",
-    "startDate": "2026-11-28T00:52:44Z",
-    "endDate": "2026-11-28T01:16:44Z",
+    "id": "Focus.it-2026-11-29T00:16",
+    "title": "Il mondo tropicale",
+    "description": "I tropici delimitano la fascia centrale della terra piu' esposta ai raggi solari; questa regione e' la piu' piovosa del globo ed ospita foreste pluviali, praterie... Regia di Non Dichiarata; DEU 2023",
+    "startDate": "2026-11-29T00:16:35Z",
+    "endDate": "2026-11-29T01:09:35Z",
     "channelId": "Focus.it"
   },
   {
-    "id": "Iris.it-2026-11-28T00:44",
-    "title": "Effie Gray",
-    "description": "Film scritto ed interpretato dal premio Oscar E. Thompson. Londra, meta' '800. Uno sguardo audace al misterioso rapporto tra l'artista John Ruskin e la moglie. Regia di R. Laxton; GBR 2014",
-    "startDate": "2026-11-28T00:44:18Z",
-    "endDate": "2026-11-28T02:27:18Z",
+    "id": "Iris.it-2026-11-29T01:11",
+    "title": "Dr. Knock",
+    "description": "Il Dr. Knock e' un ex truffatore che si finge medico diagnosticando ai malcapitati pazienti malanni immaginari per fare un sacco di soldi. Ma qualcosa andra' storto. Regia di L. Levy; FRA 2017",
+    "startDate": "2026-11-29T01:11:21Z",
+    "endDate": "2026-11-29T03:02:21Z",
     "channelId": "Iris.it"
   },
   {
-    "id": "Italia1.it-2026-11-28T01:50",
+    "id": "Italia1.it-2026-11-29T01:05",
     "title": "Studio Aperto - La giornata",
     "description": "I principali fatti e notizie della giornata a cura della redazione giornalistica di Studio Aperto.",
-    "startDate": "2026-11-28T01:50:10Z",
-    "endDate": "2026-11-28T02:02:10Z",
+    "startDate": "2026-11-29T01:05:05Z",
+    "endDate": "2026-11-29T01:16:05Z",
     "channelId": "Italia1.it"
   },
   {
-    "id": "Italia2.it-2026-11-28T00:19",
-    "title": "Dragon Ball GT",
-    "description": "S1 Ep8 Zounama viene smascherato - Trunks riesce a far ubriacare il grosso Zounama e non appena il mostro si addormenta, Domas ne approfitta e gli taglia un baffo.",
-    "startDate": "2026-11-28T00:19:19Z",
-    "endDate": "2026-11-28T00:47:19Z",
+    "id": "Italia2.it-2026-11-29T00:26",
+    "title": "Dragon Ball Daima",
+    "description": "S1 Ep16 Degesu - Dopo la vittoria nel cortile del castello, il gruppo di Goku si imbatte nelle Forze Speciali della Gendarmeria proprio all'ingresso principale.",
+    "startDate": "2026-11-29T00:26:29Z",
+    "endDate": "2026-11-29T00:53:29Z",
     "channelId": "Italia2.it"
   },
   {
-    "id": "La5.it-2026-11-28T00:31",
-    "title": "Grande Fratello Vip Live",
-    "description": "Le telecamere di Grande Fratello si accendono per seguire la vita quotidiana degli inquilini della casa piu' spiata d'Italia.",
-    "startDate": "2026-11-28T00:31:44Z",
-    "endDate": "2026-11-28T02:01:44Z",
+    "id": "La5.it-2026-11-29T01:28",
+    "title": "Terra Amara",
+    "description": "Yilmaz riabbraccia Kerem Ali e rivela il suo piano di fuga a Nazire. Fekeli sistema Mujgan e Behice in un alloggio a Cukurova, ma vieta loro di avvicinarsi a Yilmaz.",
+    "startDate": "2026-11-29T01:28:23Z",
+    "endDate": "2026-11-29T02:15:23Z",
     "channelId": "La5.it"
   },
   {
-    "id": "La7.it-2026-11-28T00:00",
-    "title": "TG La7 Notte",
-    "description": "Notizie di attualita', cronaca e societa' selezionate dalla redazione di La7.",
-    "startDate": "2026-11-28T00:00:00Z",
-    "endDate": "2026-11-28T00:10:00Z",
+    "id": "La7.it-2026-11-29T00:30",
+    "title": "L'aria che tira - Il diario",
+    "description": "La trasmissione che racconta e analizza i fatti di economia e di politica piu' vicini alla vita quotidiana.",
+    "startDate": "2026-11-29T00:30:00Z",
+    "endDate": "2026-11-29T01:20:00Z",
     "channelId": "La7.it"
   },
   {
-    "id": "La7d.it-2026-11-28T00:50",
-    "title": "Manhattan",
-    "description": "Le complicate e grottesche vicende sentimentali di un nevrotico scrittore comico, che ha il volto e la battuta fulminante di Woody Allen.",
-    "startDate": "2026-11-28T00:50:00Z",
-    "endDate": "2026-11-28T02:40:00Z",
+    "id": "La7d.it-2026-11-29T00:55",
+    "title": "Lei",
+    "description": "Da quando si e' lasciato con la ragazza che amava, Theodore non riesce a pensare ad altro, finche' un programma informatico non lo mette in contatto con Samantha...",
+    "startDate": "2026-11-29T00:55:00Z",
+    "endDate": "2026-11-29T03:10:00Z",
     "channelId": "La7d.it"
   },
   {
-    "id": "MediasetExtra.it-2026-11-28T00:59",
+    "id": "MediasetExtra.it-2026-11-29T01:00",
     "title": "Grande Fratello Vip Live",
     "description": "Appuntamento quotidiano con la casa del Grande Fratello",
-    "startDate": "2026-11-28T00:59:21Z",
-    "endDate": "2026-11-28T05:01:21Z",
+    "startDate": "2026-11-29T01:00:25Z",
+    "endDate": "2026-11-29T05:01:25Z",
     "channelId": "MediasetExtra.it"
   },
   {
-    "id": "Rai1.it-2026-11-28T00:15",
-    "title": "La Pennicanza",
-    "description": "St2026 La Nottatanza - E' tempo di novita':",
-    "startDate": "2026-11-28T00:15:00Z",
-    "endDate": "2026-11-28T01:10:00Z",
+    "id": "Rai1.it-2026-11-29T00:30",
+    "title": "Ballando con le Stelle",
+    "description": "St2026 Ballando on the road - Quinto appuntamento con i talenti di Ballando on the Road. Una carrellata di coppie, singoli e gruppi di ballo scovati in tutta Italia da Milly Carlucci e dalla sua squadra. Ogni puntata decreta un...",
+    "startDate": "2026-11-29T00:30:00Z",
+    "endDate": "2026-11-29T01:30:00Z",
     "channelId": "Rai1.it"
   },
   {
-    "id": "Rai2.it-2026-11-28T01:08",
-    "title": "Meteo 2",
-    "description": "Meteo",
-    "startDate": "2026-11-28T01:08:00Z",
-    "endDate": "2026-11-28T01:10:00Z",
+    "id": "Rai2.it-2026-11-29T00:20",
+    "title": "TG2 Cinematine'e",
+    "description": "St2026 TG2 Cinematine'e del I film della settimana, i consigli, le classifiche i protagonisti dello spettacolo si presentano al pubblico della notte. Direttore Antonio Preziosi Vicedirettore Maria Antonietta Spadorcia A cura ...",
+    "startDate": "2026-11-29T00:20:00Z",
+    "endDate": "2026-11-29T00:25:00Z",
     "channelId": "Rai2.it"
   },
   {
-    "id": "Rai3.it-2026-11-28T00:00",
-    "title": "TG3 Chi e' di scena",
-    "description": "Rubrica di informazione teatrale e dello spettacolo dal vivo; prosa, danza, arti performative. Servizi intermezzi/approfondimenti d'autore con artisti e drammaturghi. A cura di Giovanni Battista To...",
-    "startDate": "2026-11-28T00:00:00Z",
-    "endDate": "2026-11-28T00:15:00Z",
+    "id": "Rai3.it-2026-11-29T01:30",
+    "title": "Appuntamento al cinema",
+    "description": "Rubrica per la promozione della cultura cinematografica in Italia.",
+    "startDate": "2026-11-29T01:30:00Z",
+    "endDate": "2026-11-29T01:35:00Z",
     "channelId": "Rai3.it"
   },
   {
-    "id": "Rai4.it-2026-11-28T01:44",
-    "title": "Criminal Minds",
-    "description": "St16 Ep7 Quello che non ci uccide - Da qualche parte in West Virginia, una ragazza terrorizzata che striscia in una specie di tunnel chiede aiuto urlando. A Quantico, Garcia entra nell'ufficio di Prentiss per informarla di aver bacia...",
-    "startDate": "2026-11-28T01:44:00Z",
-    "endDate": "2026-11-28T02:36:00Z",
+    "id": "Rai4.it-2026-11-29T01:16",
+    "title": "Bronx",
+    "description": "Nel nord di Marsiglia si consuma un sanguinoso massacro per mano dalla banda di Bastiani. Due agenti delle forze dell'ordine rivali tra loro, Vronksi e Costa, conducono le indagini. A complicare l...",
+    "startDate": "2026-11-29T01:16:00Z",
+    "endDate": "2026-11-29T02:40:00Z",
     "channelId": "Rai4.it"
   },
   {
-    "id": "Rai5.it-2026-11-28T00:02",
-    "title": "Overland",
-    "description": "St2023 Ep5 Uganda: terra di contrasti - Concludiamo il nostro viaggio in Uganda visitando un altro Parco Naturale: quello della Valle di Kidepo, uno dei Parchi ugandesi piu' belli, ma anche uno dei meno frequentati perche' lontano dalle...",
-    "startDate": "2026-11-28T00:02:00Z",
-    "endDate": "2026-11-28T00:55:00Z",
+    "id": "Rai5.it-2026-11-29T00:21",
+    "title": "RaiNews",
+    "description": "Cronaca, politica, economia, cultura, spettacolo e sport dall'Italia e dal mondo. I fatti del giorno in tre minuti a cura di Rai News, il canale all news della Rai.. - 2026 ITA",
+    "startDate": "2026-11-29T00:21:00Z",
+    "endDate": "2026-11-29T00:22:00Z",
     "channelId": "Rai5.it"
   },
   {
-    "id": "RaiMovie.it-2026-11-28T02:00",
-    "title": "Mona Lisa Smile",
-    "description": "La professoressa Katherine Watson arriva a Wellesley per insegnare storia dell'arte a ragazze destinate a un futuro da mogli benestanti. Il suo spirito anticonformista fatica a farsi strada nella s...",
-    "startDate": "2026-11-28T02:00:00Z",
-    "endDate": "2026-11-28T04:00:00Z",
+    "id": "RaiMovie.it-2026-11-29T02:10",
+    "title": "Poly",
+    "description": "Estate 1964. Cecile, 10 anni, lascia Parigi controvoglia per un piccolo villaggio. Tra solitudine e nostalgia, la sua vita cambia quando conosce Poly, un pony del circo ingiustamente maltrattato. D...",
+    "startDate": "2026-11-29T02:10:00Z",
+    "endDate": "2026-11-29T04:00:00Z",
     "channelId": "RaiMovie.it"
   },
   {
-    "id": "RaiNews24.it-2026-11-28T00:00",
+    "id": "RaiNews24.it-2026-11-29T00:00",
     "title": "Rassegna Stampa",
     "description": ",. - ,",
-    "startDate": "2026-11-28T00:00:00Z",
-    "endDate": "2026-11-28T00:30:00Z",
+    "startDate": "2026-11-29T00:00:00Z",
+    "endDate": "2026-11-29T00:30:00Z",
     "channelId": "RaiNews24.it"
   },
   {
-    "id": "RaiPremium.it-2026-11-28T01:40",
-    "title": "Heartland",
-    "description": "St10 Ep13 Casa dolce casa - Mentre Lisa sta organizzando una festa premaman a sorpresa per Amy, a Heartland si presenta senza preavviso Mallory.",
-    "startDate": "2026-11-28T01:40:00Z",
-    "endDate": "2026-11-28T02:20:00Z",
+    "id": "RaiPremium.it-2026-11-29T00:15",
+    "title": "Blu Notte",
+    "description": "St1999 Ep4 Lidia, il delitto di Varese - Il 7 gennaio 1987 a Cittiglio, in provincia di Varese, e' stata brutalmente uccisa la ventunenne Lidia Macchi dopo essere stata violentata. La ragazza era andata a trovare un'amica ricoverata in o...",
+    "startDate": "2026-11-29T00:15:00Z",
+    "endDate": "2026-11-29T01:10:00Z",
     "channelId": "RaiPremium.it"
   },
   {
-    "id": "RaiSport.it-2026-11-28T04:35",
-    "title": "Corsa in Montagna",
-    "description": "Garda Half Marathon",
-    "startDate": "2026-11-28T04:35:00Z",
-    "endDate": "2026-11-28T04:55:00Z",
+    "id": "RaiSport.it-2026-11-29T00:15",
+    "title": "Snowboard",
+    "description": "Coppa del Mondo - Innsbruck: Big Air",
+    "startDate": "2026-11-29T00:15:00Z",
+    "endDate": "2026-11-29T01:50:00Z",
     "channelId": "RaiSport.it"
   },
   {
-    "id": "RaiStoria.it-2026-11-28T00:15",
-    "title": "I vetri tremano",
-    "description": "I vetri tremano - Nei giorni della ricorrenza, un documentario che attraverso la memoria e il vissuto dell'autore torna al terremoto dell'Irpinia del 1980. Da Cuba, dove si trova per sopralluoghi per un possibile do...",
-    "startDate": "2026-11-28T00:15:00Z",
-    "endDate": "2026-11-28T01:20:00Z",
+    "id": "RaiStoria.it-2026-11-29T00:15",
+    "title": "La Regola di San Francesco - 29 novembre 1223",
+    "description": "Il racconto di un lungo e complesso cammino che porto' alla stesura di un documento fondamentale nella storia della Chiesa, la Regola di San Francesco.",
+    "startDate": "2026-11-29T00:15:00Z",
+    "endDate": "2026-11-29T01:00:00Z",
     "channelId": "RaiStoria.it"
   },
   {
-    "id": "Rete4.it-2026-11-28T00:55",
-    "title": "Ornella vanoni special '26 - ornella e'",
-    "description": "Ornella vanoni special '26 - ornella e'",
-    "startDate": "2026-11-28T00:55:20Z",
-    "endDate": "2026-11-28T02:31:20Z",
+    "id": "Rete4.it-2026-11-29T01:23",
+    "title": "Tg4 '26 - ultima ora notte",
+    "description": "Informazione quotidiana con le notizie dall'Italia e dal mondo per il telegiornale di Rete 4.",
+    "startDate": "2026-11-29T01:23:45Z",
+    "endDate": "2026-11-29T01:41:45Z",
     "channelId": "Rete4.it"
   },
   {
-    "id": "Super.it-2026-11-28T00:15",
+    "id": "Super.it-2026-11-29T00:15",
     "title": "Camilla Store",
-    "description": "S3 Ep.8 Sweet Lolita - La passione di Flavia sono i manga giapponesi. Fiore crea un look su misura per lei in stile Sweet Lolita, con pizzi, fiocchi e merletti e delle super calze personalizzate!",
-    "startDate": "2026-11-28T00:15:00Z",
-    "endDate": "2026-11-28T00:45:00Z",
+    "description": "S3 Ep.10 College Style - Sofia ama leggere e adora l'inglese; per questo Fiore crea il look perfetto per lei in stile College, con uno zainetto, un cardigan personalizzato e una gonna decorata con toppe colorate.",
+    "startDate": "2026-11-29T00:15:00Z",
+    "endDate": "2026-11-29T00:50:00Z",
     "channelId": "Super.it"
   },
   {
-    "id": "TopCrime.it-2026-11-28T00:32",
-    "title": "Law & Order: Unita' Speciale",
-    "description": "S26 Ep6 Amore e possesso - Chris ed Ellie, due giovani influencer che viaggiano per gli Stati Uniti, vengono aggrediti in circostanze misteriose mentre si trovano sui monti Appalachi.",
-    "startDate": "2026-11-28T00:32:28Z",
-    "endDate": "2026-11-28T01:15:28Z",
+    "id": "TopCrime.it-2026-11-29T00:25",
+    "title": "Law & Order: Special Victims Unit",
+    "description": "S21 Ep20 Cio' che abbiamo da perdere - Sembra che il processo contro lo stupratore seriale Sir Toby stia per cominciare. Nel frattempo i detective affrontano gli sviluppi di alcuni casi passati.",
+    "startDate": "2026-11-29T00:25:18Z",
+    "endDate": "2026-11-29T01:06:18Z",
     "channelId": "TopCrime.it"
   },
   {
-    "id": "TV2000.va-2026-11-28T00:10",
-    "title": "SIAMO NOI",
-    "description": "Siamo Noi - Raccontare l attualita , sfidando il pessimismo e accendendo i riflettori sulle buone pratiche di un Italia che ogni giorno costruisce bene comune.",
-    "startDate": "2026-11-28T00:10:00Z",
-    "endDate": "2026-11-28T00:45:00Z",
+    "id": "TV2000.va-2026-11-29T00:30",
+    "title": "LA COMPIETA PREGHIERA DELLA SERA 2023",
+    "description": "La Compieta - Compieta",
+    "startDate": "2026-11-29T00:30:00Z",
+    "endDate": "2026-11-29T00:50:00Z",
     "channelId": "TV2000.va"
   },
   {
-    "id": "TV8.it-2026-11-28T00:20",
-    "title": "Il giustiziere della notte",
-    "description": "Eli Roth dirige Bruce Willis nel remake del classico degli anni 70 con Charles Bronson. Per vendicare la sua famiglia, un chirurgo di Chicago si trasforma in uno spietato assassino.",
-    "startDate": "2026-11-28T00:20:00Z",
-    "endDate": "2026-11-28T02:20:00Z",
+    "id": "TV8.it-2026-11-29T01:35",
+    "title": "Profondo nero di Carlo Lucarelli",
+    "description": "S1 Ep3 Assassino cerca moglie - In compagnia di Carlo Lucarelli, addentriamoci nei meandri piu' oscuri della mente criminale, scovando i segreti di queste persone. Cesare Seviatti, chiamato il Landru' del Tevere, uccide e fa a pezzi sette giovani donne nell'Italia del fascismo, usando un coltello da cucina come arma del delitto.",
+    "startDate": "2026-11-29T01:35:00Z",
+    "endDate": "2026-11-29T02:30:00Z",
     "channelId": "TV8.it"
   }
 ]
