@@ -1,284 +1,484 @@
 [
   {
-    "id": "20.it-2026-12-02T00:31",
-    "title": "Chicago Med",
-    "description": "S3 Ep14 Chiusura forzata - In seguito alla scomparsa di un neonato, l'ospedale viene dichiarato in isolamento e gli ingressi e le uscite sono tassativamente vietati.",
-    "startDate": "2026-12-02T00:31:59Z",
-    "endDate": "2026-12-02T01:10:59Z",
+    "id": "20.it-2026-12-04T00:27",
+    "title": "Chicago Med (St. 3 - Ep. 18)",
+    "startDate": "2026-12-04T00:27:00Z",
+    "endDate": "2026-12-04T01:07:00Z",
     "channelId": "20.it"
   },
   {
-    "id": "20.it-2026-12-03T00:34",
-    "title": "Chicago Med (St. 3 - Ep. 16)",
-    "startDate": "2026-12-03T00:34:00Z",
-    "endDate": "2026-12-03T01:14:00Z",
+    "id": "20.it-2026-12-04T01:07",
+    "title": "Chicago Med (St. 3 - Ep. 19)",
+    "startDate": "2026-12-04T01:07:00Z",
+    "endDate": "2026-12-04T01:47:00Z",
     "channelId": "20.it"
   },
   {
-    "id": "20.it-2026-12-03T01:14",
-    "title": "Chicago Med (St. 3 - Ep. 17)",
-    "startDate": "2026-12-03T01:14:00Z",
-    "endDate": "2026-12-03T01:55:00Z",
+    "id": "20.it-2026-12-04T01:47",
+    "title": "The Flash (St. 7 - Ep. 9)",
+    "startDate": "2026-12-04T01:47:00Z",
+    "endDate": "2026-12-04T02:27:00Z",
     "channelId": "20.it"
   },
   {
-    "id": "20.it-2026-12-03T01:55",
-    "title": "The Flash (St. 7 - Ep. 7)",
-    "startDate": "2026-12-03T01:55:00Z",
-    "endDate": "2026-12-03T02:35:00Z",
+    "id": "20.it-2026-12-04T02:27",
+    "title": "The Flash (St. 7 - Ep. 10)",
+    "startDate": "2026-12-04T02:27:00Z",
+    "endDate": "2026-12-04T03:08:00Z",
     "channelId": "20.it"
   },
   {
-    "id": "20.it-2026-12-03T02:35",
-    "title": "The Flash (St. 7 - Ep. 8)",
-    "startDate": "2026-12-03T02:35:00Z",
-    "endDate": "2026-12-03T03:15:00Z",
-    "channelId": "20.it"
-  },
-  {
-    "id": "20.it-2026-12-03T03:15",
+    "id": "20.it-2026-12-04T03:08",
     "title": "Show reel",
     "description": "Show reel '26",
-    "startDate": "2026-12-03T03:15:00Z",
-    "endDate": "2026-12-03T03:39:00Z",
+    "startDate": "2026-12-04T03:08:00Z",
+    "endDate": "2026-12-04T03:39:00Z",
     "channelId": "20.it"
   },
   {
-    "id": "20.it-2026-12-03T03:39",
-    "title": "Distretto di Polizia (St. 4 - Ep. 15)",
-    "startDate": "2026-12-03T03:39:00Z",
-    "endDate": "2026-12-03T04:19:00Z",
+    "id": "20.it-2026-12-04T03:39",
+    "title": "Distretto di Polizia (St. 4 - Ep. 17)",
+    "startDate": "2026-12-04T03:39:00Z",
+    "endDate": "2026-12-04T04:19:00Z",
     "channelId": "20.it"
   },
   {
-    "id": "20.it-2026-12-03T04:19",
-    "title": "Distretto di Polizia (St. 4 - Ep. 16)",
-    "startDate": "2026-12-03T04:19:00Z",
-    "endDate": "2026-12-03T05:00:00Z",
+    "id": "20.it-2026-12-04T04:19",
+    "title": "Distretto di Polizia (St. 4 - Ep. 18)",
+    "startDate": "2026-12-04T04:19:00Z",
+    "endDate": "2026-12-04T05:00:00Z",
     "channelId": "20.it"
   },
   {
-    "id": "20.it-2026-12-03T05:00",
+    "id": "20.it-2026-12-04T05:00",
     "title": "Show reel",
     "description": "Show reel '26",
-    "startDate": "2026-12-03T05:00:00Z",
-    "endDate": "2026-12-03T05:44:00Z",
+    "startDate": "2026-12-04T05:00:00Z",
+    "endDate": "2026-12-04T05:46:00Z",
     "channelId": "20.it"
   },
   {
-    "id": "27Twentyseven.it-2026-12-02T00:12",
+    "id": "20.it-2026-12-04T05:46",
+    "title": "Distretto di Polizia (St. 4 - Ep. 19)",
+    "startDate": "2026-12-04T05:46:00Z",
+    "endDate": "2026-12-04T06:26:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T06:26",
+    "title": "Distretto di Polizia (St. 4 - Ep. 20)",
+    "startDate": "2026-12-04T06:26:00Z",
+    "endDate": "2026-12-04T07:06:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T07:06",
+    "title": "The Cleaning Lady (St. 2 - Ep. 3)",
+    "startDate": "2026-12-04T07:06:00Z",
+    "endDate": "2026-12-04T07:56:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T07:56",
+    "title": "The Cleaning Lady (St. 2 - Ep. 4)",
+    "startDate": "2026-12-04T07:56:00Z",
+    "endDate": "2026-12-04T08:44:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T08:44",
+    "title": "Dr. House - Medical Division (St. 3 - Ep. 3)",
+    "startDate": "2026-12-04T08:44:00Z",
+    "endDate": "2026-12-04T09:35:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T09:35",
+    "title": "Dr. House - Medical Division (St. 3 - Ep. 4)",
+    "startDate": "2026-12-04T09:35:00Z",
+    "endDate": "2026-12-04T10:24:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T10:24",
+    "title": "THE BIG BANG THEORY (St. 2 - Ep. 9)",
+    "description": "Sheldon fa in modo che Leonard inizi a frequentare Stephanie, l'unica donna secondo lui abbastanza intelligente per l'amico.",
+    "startDate": "2026-12-04T10:24:00Z",
+    "endDate": "2026-12-04T10:51:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T10:51",
+    "title": "THE BIG BANG THEORY (St. 2 - Ep. 10)",
+    "description": "Leonard si rende conto che Stephanie punta ad avere una relazione seria, ma lui non si sente pronto.",
+    "startDate": "2026-12-04T10:51:00Z",
+    "endDate": "2026-12-04T11:14:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T11:14",
+    "title": "The Flash (St. 7 - Ep. 11)",
+    "startDate": "2026-12-04T11:14:00Z",
+    "endDate": "2026-12-04T12:05:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T12:05",
+    "title": "The Flash (St. 7 - Ep. 12)",
+    "startDate": "2026-12-04T12:05:00Z",
+    "endDate": "2026-12-04T12:53:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T12:53",
+    "title": "Chicago Fire (St. 12 - Ep. 1)",
+    "startDate": "2026-12-04T12:53:00Z",
+    "endDate": "2026-12-04T13:38:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T13:38",
+    "title": "Chicago Med (St. 3 - Ep. 20)",
+    "startDate": "2026-12-04T13:38:00Z",
+    "endDate": "2026-12-04T14:24:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T14:24",
+    "title": "Chicago Med (St. 4 - Ep. 1)",
+    "startDate": "2026-12-04T14:24:00Z",
+    "endDate": "2026-12-04T15:12:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T15:12",
+    "title": "The Cleaning Lady (St. 2 - Ep. 3)",
+    "startDate": "2026-12-04T15:12:00Z",
+    "endDate": "2026-12-04T16:01:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T16:01",
+    "title": "The Cleaning Lady (St. 2 - Ep. 4)",
+    "startDate": "2026-12-04T16:01:00Z",
+    "endDate": "2026-12-04T16:53:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T16:53",
+    "title": "Dr. House - Medical Division (St. 3 - Ep. 3)",
+    "startDate": "2026-12-04T16:53:00Z",
+    "endDate": "2026-12-04T17:40:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T17:40",
+    "title": "Dr. House - Medical Division (St. 3 - Ep. 4)",
+    "startDate": "2026-12-04T17:40:00Z",
+    "endDate": "2026-12-04T18:31:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T18:31",
+    "title": "Chicago Fire (St. 12 - Ep. 1)",
+    "startDate": "2026-12-04T18:31:00Z",
+    "endDate": "2026-12-04T19:16:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T19:16",
+    "title": "THE BIG BANG THEORY (St. 2 - Ep. 9)",
+    "description": "Sheldon fa in modo che Leonard inizi a frequentare Stephanie, l'unica donna secondo lui abbastanza intelligente per l'amico.",
+    "startDate": "2026-12-04T19:16:00Z",
+    "endDate": "2026-12-04T19:40:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T19:40",
+    "title": "THE BIG BANG THEORY (St. 2 - Ep. 10)",
+    "description": "Leonard si rende conto che Stephanie punta ad avere una relazione seria, ma lui non si sente pronto.",
+    "startDate": "2026-12-04T19:40:00Z",
+    "endDate": "2026-12-04T20:09:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T20:09",
+    "title": "The Bourne Supremacy (2004)",
+    "startDate": "2026-12-04T20:09:00Z",
+    "endDate": "2026-12-04T22:12:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-04T22:12",
+    "title": "L'uomo d'acciaio (2013)",
+    "startDate": "2026-12-04T22:12:00Z",
+    "endDate": "2026-12-05T00:38:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-05T00:38",
+    "title": "Chicago Med (St. 3 - Ep. 20)",
+    "startDate": "2026-12-05T00:38:00Z",
+    "endDate": "2026-12-05T01:19:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-05T01:19",
+    "title": "Chicago Med (St. 4 - Ep. 1)",
+    "startDate": "2026-12-05T01:19:00Z",
+    "endDate": "2026-12-05T01:58:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-05T01:58",
+    "title": "The Flash (St. 7 - Ep. 11)",
+    "startDate": "2026-12-05T01:58:00Z",
+    "endDate": "2026-12-05T02:39:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-05T02:39",
+    "title": "The Flash (St. 7 - Ep. 12)",
+    "startDate": "2026-12-05T02:39:00Z",
+    "endDate": "2026-12-05T03:19:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-05T03:19",
+    "title": "Show reel",
+    "description": "Show reel '26",
+    "startDate": "2026-12-05T03:19:00Z",
+    "endDate": "2026-12-05T03:39:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-05T03:39",
+    "title": "Distretto di Polizia (St. 4 - Ep. 19)",
+    "startDate": "2026-12-05T03:39:00Z",
+    "endDate": "2026-12-05T04:19:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "20.it-2026-12-05T04:19",
+    "title": "Distretto di Polizia (St. 4 - Ep. 20)",
+    "startDate": "2026-12-05T04:19:00Z",
+    "endDate": "2026-12-05T05:04:00Z",
+    "channelId": "20.it"
+  },
+  {
+    "id": "27Twentyseven.it-2026-12-04T00:43",
     "title": "Super Car",
-    "description": "S6 Ep22 La spedizione maledetta - Uno degli archeologi impegnati nella ricerca del tesoro appartenuto ad una remota civilta', viene trovato morto. Michael crede che qualcuno voglia impadronirsene.",
-    "startDate": "2026-12-02T00:12:50Z",
-    "endDate": "2026-12-02T01:02:50Z",
+    "description": "S1 Ep5 Giro della morte - Il computer della Fondazione Knight e' sulle tracce di Lawrence Blake, che rileva le ipoteche sulle aziende, improvvisamente fallite di proprieta' di Sammy Phillis.",
+    "startDate": "2026-12-04T00:43:12Z",
+    "endDate": "2026-12-04T01:29:12Z",
     "channelId": "27Twentyseven.it"
   },
   {
-    "id": "Canale5.it-2026-12-02T00:23",
-    "title": "Uomini e donne",
-    "description": "L'appuntamento quotidiano con il talk show dei sentimenti. Tra le novita' la presenza di Alessandra Mussolini in qualita' di opinionista insieme a Tina Cipollari, Tini' Cansino e Gianni Sperti.",
-    "startDate": "2026-12-02T00:23:53Z",
-    "endDate": "2026-12-02T01:33:53Z",
+    "id": "Canale5.it-2026-12-04T00:24",
+    "title": "Tg5",
+    "description": "Le notizie piu' importanti, nazionali e internazionali, con approfondimenti e rubriche, a cura della redazione giornalistica di Canale 5.",
+    "startDate": "2026-12-04T00:24:26Z",
+    "endDate": "2026-12-04T01:03:26Z",
     "channelId": "Canale5.it"
   },
   {
-    "id": "CieloTV.it-2026-12-02T01:05",
-    "title": "Continental Split: Terrore imminente",
-    "description": "La faglia di New Madrid minaccia di spaccare in due gli Stati Uniti. Una squadra di sismologi e agenti governativi, spinti dalla disperazione, corre contro il tempo per scongiurare il disastro.",
-    "startDate": "2026-12-02T01:05:00Z",
-    "endDate": "2026-12-02T02:45:00Z",
+    "id": "CieloTV.it-2026-12-04T00:40",
+    "title": "Affari di famiglia",
+    "description": "S20 Ep5 Una Fender customizzata - Rick non sa se una figurina del campione del baseball Honus Wagner vale un bello swing.",
+    "startDate": "2026-12-04T00:40:00Z",
+    "endDate": "2026-12-04T01:25:00Z",
     "channelId": "CieloTV.it"
   },
   {
-    "id": "Cine34.it-2026-12-02T00:30",
-    "title": "Una vergine in famiglia",
-    "description": "Una ragazza di rispettabile famiglia borghese, si e' mantenuta vergine, ma quando scopre l'ipocrisia dei parenti si scatena. Regia di L. Delli Azzeri, con F. Gonella, G. Dei; ITA 1975",
-    "startDate": "2026-12-02T00:30:00Z",
-    "endDate": "2026-12-02T02:00:00Z",
+    "id": "Cine34.it-2026-12-04T01:45",
+    "title": "La madama",
+    "description": "Vito e' ossessionato dalla carriera: riesce a diventare agente della squadra mobile grazie a raccomandazioni ma non si accontenta. Regia di D. Tessari; ITA 1975",
+    "startDate": "2026-12-04T01:45:13Z",
+    "endDate": "2026-12-04T03:21:13Z",
     "channelId": "Cine34.it"
   },
   {
-    "id": "Focus.it-2026-12-02T00:21",
-    "title": "Presenze aliene",
-    "description": "La California pare una delle mete predilette dai visitatori alieni. I ricercatori puntano i radiotelescopi verso lo spazio, nella speranza di captare segnali.",
-    "startDate": "2026-12-02T00:21:29Z",
-    "endDate": "2026-12-02T01:09:29Z",
+    "id": "Focus.it-2026-12-04T00:17",
+    "title": "Prove sepolte - Le avventure..",
+    "description": ".. dell'archeologia - In Europa, tombe e campi di battaglia svelano guerrieri, armi e potere nelle antiche societa' del Bronzo e del Ferro.",
+    "startDate": "2026-12-04T00:17:00Z",
+    "endDate": "2026-12-04T01:08:00Z",
     "channelId": "Focus.it"
   },
   {
-    "id": "Iris.it-2026-12-02T00:30",
-    "title": "Resa dei conti a Little Tokyo",
-    "description": "A contrastare la Yakuza a Los Angeles, ci sono due poliziotti: un americano cresciuto in Giappone e un nippo-americano cresciuto in California. Regia di M. Lester; USA 1991",
-    "startDate": "2026-12-02T00:30:11Z",
-    "endDate": "2026-12-02T01:55:11Z",
+    "id": "Iris.it-2026-12-04T01:16",
+    "title": "La neve cade sui cedri",
+    "description": "Ethan Hawke nell'adattamento cinematografico dell'omonimo romanzo di David Guterson. Un giornalista indaga su un misterioso omicidio. Regia di S. Hicks, con E. Hawke, J. Cromwell; USA 1999",
+    "startDate": "2026-12-04T01:16:25Z",
+    "endDate": "2026-12-04T03:20:25Z",
     "channelId": "Iris.it"
   },
   {
-    "id": "Italia1.it-2026-12-02T00:39",
+    "id": "Italia1.it-2026-12-04T01:13",
     "title": "Studio Aperto - La giornata",
     "description": "I principali fatti e notizie della giornata a cura della redazione giornalistica di Studio Aperto.",
-    "startDate": "2026-12-02T00:39:24Z",
-    "endDate": "2026-12-02T00:56:24Z",
+    "startDate": "2026-12-04T01:13:10Z",
+    "endDate": "2026-12-04T01:25:10Z",
     "channelId": "Italia1.it"
   },
   {
-    "id": "Italia2.it-2026-12-02T00:23",
-    "title": "My Hero Academia",
-    "description": "S8 Ep4 Quirk: Distruzione esplosiva - In un flashback, due fratelli gemelli nascono in un'epoca in cui i Quirk non erano ancora noti, e vengono trascinati insieme nel fiume sul cadavere della madre.",
-    "startDate": "2026-12-02T00:23:58Z",
-    "endDate": "2026-12-02T00:54:58Z",
+    "id": "Italia2.it-2026-12-04T00:19",
+    "title": "Dragon Ball GT",
+    "description": "S1 Ep21 Il piano di Trunks e Gil - Goku e Lilde continuano a combattere finche' anche Pan non raggiunge il campo di battaglia per mostrare al nonno la sfera del drago ritrovata.",
+    "startDate": "2026-12-04T00:19:28Z",
+    "endDate": "2026-12-04T00:45:28Z",
     "channelId": "Italia2.it"
   },
   {
-    "id": "La5.it-2026-12-02T02:17",
-    "title": "Love, Reason, Get Even",
-    "description": "Menekse e' al culmine della gioia: il suo ristorante ha finalmente riaperto e lei e' talmente felice che riaccoglie il figlio Ekrem in casa. Ma il buonumore di Ekrem dura poco.",
-    "startDate": "2026-12-02T02:17:05Z",
-    "endDate": "2026-12-02T03:03:05Z",
+    "id": "La5.it-2026-12-04T00:34",
+    "title": "Natale a Bramble House",
+    "description": "Poco prima di Natale, Finn decide di scoprire se suo padre, appena scomparso, sia stato raggirato dalla sua infermiera. Regia di S. R. Monroe; CAN 2017",
+    "startDate": "2026-12-04T00:34:50Z",
+    "endDate": "2026-12-04T02:01:50Z",
     "channelId": "La5.it"
   },
   {
-    "id": "La7.it-2026-12-02T00:00",
+    "id": "La7.it-2026-12-04T00:00",
     "title": "TG La7 Notte",
     "description": "Notizie di attualita', cronaca e societa' selezionate dalla redazione di La7.",
-    "startDate": "2026-12-02T00:00:00Z",
-    "endDate": "2026-12-02T00:10:00Z",
+    "startDate": "2026-12-04T00:00:00Z",
+    "endDate": "2026-12-04T00:10:00Z",
     "channelId": "La7.it"
   },
   {
-    "id": "La7d.it-2026-12-02T01:00",
-    "title": "Marie Antoinette",
-    "description": "Un ritratto originale e inaspettato della Regina di Francia ghigliottinata nel 1793, interpretata da Kirsten Dunst.",
-    "startDate": "2026-12-02T01:00:00Z",
-    "endDate": "2026-12-02T03:15:00Z",
+    "id": "La7d.it-2026-12-04T00:20",
+    "title": "E' arrivato mio fratello",
+    "description": "La quotidianita' monotona di un insegnante viene scombussolata dalla visita di suo fratello gemello, che per vivere suona nei piano bar.",
+    "startDate": "2026-12-04T00:20:00Z",
+    "endDate": "2026-12-04T02:10:00Z",
     "channelId": "La7d.it"
   },
   {
-    "id": "MediasetExtra.it-2026-12-02T00:41",
+    "id": "MediasetExtra.it-2026-12-04T00:58",
     "title": "Non e' la Rai",
     "description": "Non e' la Rai",
-    "startDate": "2026-12-02T00:41:57Z",
-    "endDate": "2026-12-02T01:39:57Z",
+    "startDate": "2026-12-04T00:58:11Z",
+    "endDate": "2026-12-04T01:52:11Z",
     "channelId": "MediasetExtra.it"
   },
   {
-    "id": "Rai1.it-2026-12-02T00:25",
+    "id": "Rai1.it-2026-12-04T00:25",
     "title": "La Pennicanza",
     "description": "St2026 La Nottatanza - E' tempo di novita':",
-    "startDate": "2026-12-02T00:25:00Z",
-    "endDate": "2026-12-02T01:20:00Z",
+    "startDate": "2026-12-04T00:25:00Z",
+    "endDate": "2026-12-04T01:20:00Z",
     "channelId": "Rai1.it"
   },
   {
-    "id": "Rai2.it-2026-12-02T00:30",
-    "title": "Bar Giuseppe",
-    "description": "Bar Giuseppe - Giuseppe gestisce il bar e la stazione di servizio d'una zona rurale e rimane vedovo con due figli gia' adulti. Bikira e' sbarcata da poco dall'Africa. Giuseppe la assume come cameriera. I due si i...",
-    "startDate": "2026-12-02T00:30:00Z",
-    "endDate": "2026-12-02T01:51:00Z",
+    "id": "Rai2.it-2026-12-04T01:11",
+    "title": "Meteo 2",
+    "description": "Meteo",
+    "startDate": "2026-12-04T01:11:00Z",
+    "endDate": "2026-12-04T01:15:00Z",
     "channelId": "Rai2.it"
   },
   {
-    "id": "Rai3.it-2026-12-02T00:00",
+    "id": "Rai3.it-2026-12-04T00:00",
     "title": "Meteo 3",
     "description": "Meteo",
-    "startDate": "2026-12-02T00:00:00Z",
-    "endDate": "2026-12-02T00:05:00Z",
+    "startDate": "2026-12-04T00:00:00Z",
+    "endDate": "2026-12-04T00:05:00Z",
     "channelId": "Rai3.it"
   },
   {
-    "id": "Rai4.it-2026-12-02T00:00",
-    "title": "Concrete Utopia",
-    "description": "Seoul e' rasa al suolo da un sisma, tranne un unico condominio dove vivono Min-sun e Myung-hwa. I residenti, guidati da Yeong-tak, scacciano i sopravvissuti esterni per preservare le risorse. L'equ...",
-    "startDate": "2026-12-02T00:00:00Z",
-    "endDate": "2026-12-02T02:09:00Z",
+    "id": "Rai4.it-2026-12-04T01:36",
+    "title": "Criminal Minds 17",
+    "description": "St17 Ep5 Teoria della cospirazione - Voit e' stato ritrasferito a Quantico poiche' l'Unita' di Analisi Comportamentale ha capito di aver nuovamente bisogno della sua collaborazione per contattare e scovare Damien Booth, il leader del...",
+    "startDate": "2026-12-04T01:36:00Z",
+    "endDate": "2026-12-04T02:20:00Z",
     "channelId": "Rai4.it"
   },
   {
-    "id": "Rai5.it-2026-12-02T00:00",
-    "title": "Rock Legends: Prince",
-    "description": "La storia dell'impareggiabile compositore e polistrumentista scomparso il 21 aprile 2016 all'eta' di 57 anni.",
-    "startDate": "2026-12-02T00:00:00Z",
-    "endDate": "2026-12-02T00:44:00Z",
+    "id": "Rai5.it-2026-12-04T00:05",
+    "title": "The Great Songwriters",
+    "description": "Richard Ashcroft - Esploso sulla scena internazionale come frontman dei Verve, Richard Ashcroft e' autore di canzoni indimenticabili. In uno studio raccolto, l'artista racconta la genesi e il processo creativo dei su...",
+    "startDate": "2026-12-04T00:05:00Z",
+    "endDate": "2026-12-04T00:51:00Z",
     "channelId": "Rai5.it"
   },
   {
-    "id": "RaiMovie.it-2026-12-02T01:40",
-    "title": "Chinatown",
-    "description": "Los Angeles, 1937. Il detective J. Gittes indaga sul capo del Dipartimento Acque e scopre un intrigo di corruzione e speculazioni guidato dal potente Noah Cross. Tra inganni e segreti oscuri, il ca...",
-    "startDate": "2026-12-02T01:40:00Z",
-    "endDate": "2026-12-02T04:00:00Z",
+    "id": "RaiMovie.it-2026-12-04T00:35",
+    "title": "Appuntamento al cinema",
+    "description": "RUBRICA - Rubrica per la promozione della cultura cinematografica in Italia.. - 2026 ITA",
+    "startDate": "2026-12-04T00:35:00Z",
+    "endDate": "2026-12-04T00:40:00Z",
     "channelId": "RaiMovie.it"
   },
   {
-    "id": "RaiNews24.it-2026-12-02T00:00",
+    "id": "RaiNews24.it-2026-12-04T00:00",
     "title": "Rassegna Stampa",
     "description": ",. - ,",
-    "startDate": "2026-12-02T00:00:00Z",
-    "endDate": "2026-12-02T00:30:00Z",
+    "startDate": "2026-12-04T00:00:00Z",
+    "endDate": "2026-12-04T00:30:00Z",
     "channelId": "RaiNews24.it"
   },
   {
-    "id": "RaiPremium.it-2026-12-02T01:25",
-    "title": "Heartland",
-    "description": "St10 Ep17 Il sognatore - Ty, appena atterrato all'aeroporto, viene ricoverato d'urgenza in ospedale e le sue condizioni sono molto gravi.",
-    "startDate": "2026-12-02T01:25:00Z",
-    "endDate": "2026-12-02T02:10:00Z",
+    "id": "RaiPremium.it-2026-12-04T00:35",
+    "title": "Elsbeth",
+    "description": "St1 Ep10 Un giusto finale - Quando un antipatico fotografo di moda viene assassinato durante una sfilata, Elsbeth e la squadra indagano. Nel frattempo, il ruolo di Elsbeth al Distretto viene messo in discussione.",
+    "startDate": "2026-12-04T00:35:00Z",
+    "endDate": "2026-12-04T01:20:00Z",
     "channelId": "RaiPremium.it"
   },
   {
-    "id": "RaiSport.it-2026-12-02T00:55",
-    "title": "Calcio: Mondiali femminili",
-    "description": "St2026 Qualificazioni: Finlandia - Italia (andata) - Calcio. Qualificazioni al Campionato Mondiale Femminile di Calcio 2027. Play Off Girone UEFA - 2 turno - Partita di Andata. In diretta dalla Bolt Arena di Helsinki.",
-    "startDate": "2026-12-02T00:55:00Z",
-    "endDate": "2026-12-02T03:25:00Z",
+    "id": "RaiSport.it-2026-12-04T03:25",
+    "title": "Pallavolo: Serie A Maschile 2026",
+    "description": "St2026 8a giornata: Piacenza - Monza - Nell'ottava giornata della SuperLega Credem Banca 2026-2027, Gas Sales Bluenergy Piacenza e Vero Volley Monza si affrontano in una nuova sfida del massimo campionato italiano.",
+    "startDate": "2026-12-04T03:25:00Z",
+    "endDate": "2026-12-04T05:00:00Z",
     "channelId": "RaiSport.it"
   },
   {
-    "id": "RaiStoria.it-2026-12-02T00:15",
-    "title": "Viaggio sentimentale nell'Italia dei vini",
-    "description": "St1980 Ep3 Puntata del Il viaggio di Veronelli alla ricerca dei",
-    "startDate": "2026-12-02T00:15:00Z",
-    "endDate": "2026-12-02T01:00:00Z",
+    "id": "RaiStoria.it-2026-12-04T00:10",
+    "title": "Sguardi in camera",
+    "description": "St2026 Ep4 Anni '50. C'eravamo tanto filmati - Dal dopoguerra al 1960, le cineprese raccontano un paese che rinasce: la nascita della repubblica, il voto alle donne e gli scontri politici. Tra fabbriche e campagne, automobili e televisori, il b...",
+    "startDate": "2026-12-04T00:10:00Z",
+    "endDate": "2026-12-04T00:45:00Z",
     "channelId": "RaiStoria.it"
   },
   {
-    "id": "Rete4.it-2026-12-02T01:31",
-    "title": "Tg4 '26 - ultima ora notte",
-    "description": "Informazione quotidiana con le notizie dall'Italia e dal mondo per il telegiornale di Rete 4.",
-    "startDate": "2026-12-02T01:31:52Z",
-    "endDate": "2026-12-02T01:49:52Z",
+    "id": "Rete4.it-2026-12-04T00:16",
+    "title": "The Irrational",
+    "description": "S1 Ep10 Notizia bomba - Alec e il suo team si trovano faccia a faccia con l'uomo incarcerato per l'attentato alla chiesa avvenuto 20 anni prima.",
+    "startDate": "2026-12-04T00:16:48Z",
+    "endDate": "2026-12-04T01:07:48Z",
     "channelId": "Rete4.it"
   },
   {
-    "id": "Super.it-2026-12-02T00:10",
+    "id": "Super.it-2026-12-04T00:15",
     "title": "Camilla Store",
-    "description": "S4 Ep.6 L'evento - Grande evento speciale al Camilla Store: le piccole fan incontrano Fiore e visitano il nuovo atelier per creare il proprio personale stile, passando per make up e hairstyle, angolo bijoux e set fotografico.",
-    "startDate": "2026-12-02T00:10:00Z",
-    "endDate": "2026-12-02T00:45:00Z",
+    "description": "S5 Ep.4 Hoop Dancing Style - Livia e Daniele non sono solo cugini, sono anche best friends. L'amore per lo sport e la passione per la danza hanno fatto venire in mente a Fiore lo stile perfetto per loro.",
+    "startDate": "2026-12-04T00:15:00Z",
+    "endDate": "2026-12-04T00:45:00Z",
     "channelId": "Super.it"
   },
   {
-    "id": "TopCrime.it-2026-12-02T00:30",
-    "title": "C.S.I. Miami",
-    "description": "S6 Ep6 Filtro solare - Due persone vengono uccise con lo stesso modus operandi. Le indagini riveleranno che l'assassino doveva essere una persona allergica al sole.",
-    "startDate": "2026-12-02T00:30:43Z",
-    "endDate": "2026-12-02T01:15:43Z",
+    "id": "TopCrime.it-2026-12-04T00:35",
+    "title": "Law & Order: I due volti della giustizia",
+    "description": "S24 Ep14 Un prezzo da pagare - Un attore decide di sottoporsi a una terapia farmacologica sperimentale e finisce per essere assassinato. Shaw riallaccia i rapporti con un suo vecchio mentore.",
+    "startDate": "2026-12-04T00:35:06Z",
+    "endDate": "2026-12-04T01:17:06Z",
     "channelId": "TopCrime.it"
   },
   {
-    "id": "TV2000.va-2026-12-02T00:15",
-    "title": "LA COMPIETA PREGHIERA DELLA SERA 2023",
-    "description": "La Compieta - Compieta",
-    "startDate": "2026-12-02T00:15:00Z",
-    "endDate": "2026-12-02T00:35:00Z",
+    "id": "TV2000.va-2026-12-04T00:20",
+    "title": "Le cose di casa",
+    "description": "Le cose di casa - Le cose di casa",
+    "startDate": "2026-12-04T00:20:00Z",
+    "endDate": "2026-12-04T01:05:00Z",
     "channelId": "TV2000.va"
   },
   {
-    "id": "TV8.it-2026-12-02T02:50",
-    "title": "Lady Killer",
-    "description": "Lady Killer",
-    "startDate": "2026-12-02T02:50:00Z",
-    "endDate": "2026-12-02T03:40:00Z",
+    "id": "TV8.it-2026-12-04T01:20",
+    "title": "Delitti - Pamela Mastropietro",
+    "description": "S1 Ep2 Parte 2 - Attraverso testimonianze inedite di familiari, concittadini e giornalisti, ripercorriamo il caso di Pamela Mastropietro. Grazie a una videocamera di sorveglianza, viene arrestato un giovane nigeriano, Innocent Oseghale.",
+    "startDate": "2026-12-04T01:20:00Z",
+    "endDate": "2026-12-04T02:15:00Z",
     "channelId": "TV8.it"
   }
 ]
